@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio Web</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #fff0c7;
+            color: #333333;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #300303;
+            color: rgb(255, 196, 87);
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 3em;
+        }
+
+        header p {
+            font-size: 1.2em;
+            margin-top: 10px;
+        }
+
+        nav {
+            background-color: #5e1806;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: rgb(255, 212, 131);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #bc761a;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        section {
+            margin-bottom: 60px;
+        }
+
+        section h2 {
+            font-size: 2em;
+            color: #50302c;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .about p,
+        .skills p,
+        .contact p {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 1.1em;
+        }
+
+        .skills ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 0;
+            margin-top: 20px;
+        }
+
+        .skills li {
+            background-color: #ffc55a;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .project {
+            background-color: #ffe17e;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+
+        .project:hover {
+            transform: scale(1.03);
+        }
+
+        .project img {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+
+        .project h3 {
+            margin-bottom: 10px;
+            font-size: 1.2em;
+            color: #4b0707;
+        }
+
+        footer {
+            background-color: #1b0302;
+            color: rgb(255, 243, 178);
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2em;
+            }
+
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Jose Morales</h1>
+        <p>Ilustrador digital</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <div class="container">
+
+        <!-- Sobre mí -->
+        <section id="sobre-mi" class="about">
+            <h2>Sobre mí</h2>
+            <p>Hola, soy Jose Morales, un ilustrador que le fascina la ficción y crea historias con dibujos interesantes y conceptos creativos y coloridos.</p>
+        </section>
+
+        <!-- Habilidades -->
+        <section id="habilidades" class="skills">
+            <h2>Habilidades</h2>
+            <p>Estas son algunas de las herramientas y tecnologías que manejo:</p>
+            <ul>
+                <li>IbisPaint</li>
+                <li>AdoveIlustrator</li>
+                <li>Photoshop</li>
+                <li>Krita</li>
+            </ul>
+        </section>
+
+        <!-- Proyectos -->
+        <section id="proyectos" class="projects">
+            <h2>Proyectos</h2>
+
+            <div class="project">
+                <img src="https://www.shutterstock.com/image-vector/colorful-panel-comic-blank-speech-600nw-2441504255.jpg" alt="Proyecto 1">
+                <h3>Series y comics</h3>
+                <p>Historias personales hechas por mi donde se explora mundos de fantasia y ciencia ficción.</p>
+            </div>
+
+            <div class="project">
+                <img src="https://img.freepik.com/vector-premium/diseno-vectorial-paisaje-costero-brisa-oceanica_944365-1451.jpg?semt=ais_incoming&w=740&q=80" alt="Proyecto 2">
+                <h3>Ilustración</h3>
+                <p>Las capacidades de crear ilustraciones increibles es un fuerte que tengo.</p>
+            </div>
+
+            <div class="project">
+                <img src="https://i.pinimg.com/originals/f7/04/dc/f704dcb9f51aeb553b84d16d733e595c.jpg" alt="Proyecto 3">
+                <h3>Historias</h3>
+                <p>Creo historias que toman conceptos interesantes y conectan con el lector.</p>
+            </div>
+        </section>
+
+        <!-- Contacto -->
+        <section id="contacto" class="contact">
+            <h2>Contacto</h2>
+            <p>¿Te interesa trabajar conmigo o tienes alguna pregunta? Escríbeme a <a href="mailto:juan@example.com">jose@example.com</a>.</p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 José Morales. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
